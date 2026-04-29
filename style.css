@@ -1,0 +1,26 @@
+/*Body */
+body.dark-mode, 
+body.dark-mode .entry-content,
+body.dark-mode #page {
+    background-color: #1a1a1a !important;
+}
+
+/*wp-block*/
+body.dark-mode .entry-content div,
+body.dark-mode .wp-block-group,
+body.dark-mode .wp-block-columns,
+body.dark-mode .wp-block-column {
+    background-color: transparent !important;
+    background: transparent !important;
+}
+
+/*texto*/
+body.dark-mode * {
+    color: #ffffff !important;
+}
+
+/*tarjetas de productos */
+body.dark-mode .producto-card {
+    background-color: #333333 !important;
+    border: 1px solid #444 !important;
+}
